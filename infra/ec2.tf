@@ -106,7 +106,7 @@ resource "aws_iam_instance_profile" "ec2_cloudwatch" {
 
 resource "aws_instance" "server" {
   ami           = data.aws_ami.ubuntu.id
-  instance_type = "t3.small"
+  instance_type = "t2.nano"
 
   primary_network_interface {
     network_interface_id = aws_network_interface.rails_eni.id
