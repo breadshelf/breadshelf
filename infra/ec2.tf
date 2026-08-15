@@ -4,7 +4,7 @@ data "aws_ami" "ubuntu" {
 
   filter {
     name   = "image-id"
-    values = ["ami-0b0b78dcacbab728f"]
+    values = ["ami-048f644e868baa0e8"]
   }
 }
 
